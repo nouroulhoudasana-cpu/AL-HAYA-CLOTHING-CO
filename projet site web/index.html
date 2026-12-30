@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AL Haya Clothing Co</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="barre-haut">AL HAYA CLOTHING CO</div>
+
+    <img class="couverture" src="images/couverure.jpg" alt="Bannière de la boutique" width="1200" height="800">
+
+    <div class="carte-boutique">
+      <img class="logo" src="images/logo.jpg" alt="Logo de la boutique" width="300" height="300">
+
+      <div class="infos">
+        <h1>Al Haya Clothing Co</h1>
+        <p class="Ouagadougou">Ouagadougou, Burkina Faso</p>
+        <span class="badge">👗 Mode &amp; Vêtements</span>
+        <p class="description">Prêt-à-porter, robes, abayas, voiles, sacs, accessoires, soins de la peau 😊🦋</p>
+      </div>
+    </div>
+
+    <div class="contacts">
+      <a href="tel:+22677382409">📞 Appeler</a>
+      <a href="https://wa.me/22679928566?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9e%20par%20un%20produit" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="https://www.tiktok.com/@nourasana1" target="_blank" rel="noopener">🎵 TikTok</a>
+    </div>
+  </header>
+
+  <main>
+    <button class="bouton-categorie actif" data-categorie="tous" onclick="filter('tous')">Tous</button>
+    <button class="bouton-categorie" data-categorie="vetements" onclick="filter('vetements')">Vêtements</button>
+    <button class="bouton-categorie" data-categorie="Foulards&voils" onclick="filter('Foulards&voils')">Foulards &amp; Voiles</button>
+    <button class="bouton-categorie" data-categorie="accessoires" onclick="filter('accessoires')">Accessoires</button>
+    <p class="compteur" id="compteur"></p>
+
+    <section class="produits" id="liste-produits"></section>
+  </main>
+
+  <footer>
+    <p class="footer-nom">Al Haya Clothing Co</p>
+    <p class="footer-slogan">Mode &amp; accessoires pour femme</p>
+
+    <div class="footer-liens">
+      <a href="tel:+22677382409">📞 Appeler</a>
+      <a href="https://wa.me/22679928566?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9e%20par%20un%20produit" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="https://www.tiktok.com/@nourasana1" target="_blank" rel="noopener">🎵 TikTok</a>
+    </div>
+    <p class="footer-copyright">© 2026 Al Haya Clothing Co. Tous droits réservés.</p>
+  </footer>
+
+  <button class="bouton-panier" type="button" onclick="basculerPanier()">
+    🛒 Panier <span id="panier-nombre">0</span>
+  </button>
+
+  <aside class="panier" id="panier" aria-label="Panier">
+    <div class="panier-tete">
+      <h2>Mon panier</h2>
+      <button class="panier-fermer" type="button" onclick="basculerPanier()" aria-label="Fermer le panier">✕</button>
+    </div>
+
+    <ul id="panier-liste"></ul>
+
+    <p class="panier-total">Total : <span id="panier-total">0 FCFA</span></p>
+    <a id="panier-commande" class="panier-commande" href="#" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+  </aside>
+
+  <script src="./script.js"></script>
+</body>
+</html>
